@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tumbleworks — Build, Drop, Wreck</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="brand">
+      <div id="logo">TUMBLEWORKS</div>
+      <div id="tagline">physics sandbox · build · drop · wreck</div>
+    </div>
+    <div id="simcontrols">
+      <button id="btn-pause" class="ctl" title="Pause (P)">⏸ Pause</button>
+      <button id="btn-slow" class="ctl" title="Slow motion (T)">🐌 Slow-mo</button>
+      <button id="btn-ignite" class="ctl" title="Ignite rockets (F)">🚀 Ignite</button>
+      <label class="selwrap">Gravity
+        <select id="sel-gravity">
+          <option value="earth" selected>Earth</option>
+          <option value="moon">Moon</option>
+          <option value="zero">Zero-G</option>
+        </select>
+      </label>
+      <label class="selwrap">Preset
+        <select id="sel-preset">
+          <option value="">— load —</option>
+          <option value="tower">Tall Tower</option>
+          <option value="cart">Cart &amp; Ramp</option>
+          <option value="pyramid">Pyramid</option>
+          <option value="bridge">Bridge</option>
+        </select>
+      </label>
+      <label class="selwrap">Challenge
+        <select id="sel-challenge">
+          <option value="free" selected>Free play</option>
+          <option value="stack">Stack Master</option>
+          <option value="basket">Basket Shot</option>
+          <option value="demolition">Demolition</option>
+        </select>
+      </label>
+      <button id="btn-clear" class="ctl danger" title="Clear everything (C)">🧹 Clear</button>
+    </div>
+  </header>
+  <div id="toolbar">
+    <div class="group" id="tools">
+      <span class="glabel">TOOL</span>
+      <button class="tool sel" data-tool="build" title="Place parts (1)">🔨 Build</button>
+      <button class="tool" data-tool="drag" title="Grab and throw (2)">✋ Drag</button>
+      <button class="tool" data-tool="weld" title="Weld two parts together (3)">🔩 Weld</button>
+      <button class="tool" data-tool="blast" title="Explosion at cursor (4)">💥 Blast</button>
+      <button class="tool" data-tool="erase" title="Remove parts (5)">🧽 Erase</button>
+    </div>
+    <div class="group" id="parts">
+      <span class="glabel">PART</span>
+      <button class="part sel" data-part="crate"><i class="sw crate"></i>Crate</button>
+      <button class="part" data-part="plank"><i class="sw plank"></i>Plank</button>
+      <button class="part" data-part="girder"><i class="sw girder"></i>Girder</button>
+      <button class="part" data-part="ball"><i class="sw ball"></i>Ball</button>
+      <button class="part" data-part="wheel"><i class="sw wheel"></i>Wheel</button>
+      <button class="part" data-part="stone"><i class="sw stone"></i>Stone</button>
+      <button class="part" data-part="tnt"><i class="sw tnt"></i>TNT</button>
+      <button class="part" data-part="rocket"><i class="sw rocket"></i>Rocket</button>
+      <button class="part" data-part="balloon"><i class="sw balloon"></i>Balloon</button>
+      <button class="part" data-part="egg"><i class="sw egg"></i>Egg</button>
+    </div>
+    <div class="group" id="opts">
+      <button id="btn-snap" class="ctl sel" title="Grid snap (G)">🧲 Snap</button>
+      <span id="count">0 parts</span>
+    </div>
+  </div>
+  <canvas id="game" width="1280" height="594"></canvas>
+  <footer id="hints">
+    Click to place · R rotate · wheel angle · drag to throw · F ignite rockets · P pause · T slow-mo · C clear · 1–5 tools
+  </footer>
+</div>
+<script src="config.js"></script>
+<script src="rng.js"></script>
+<script src="physics.js"></script>
+<script src="parts.js"></script>
+<script src="audio.js"></script>
+<script src="challenges.js"></script>
+<script src="input.js"></script>
+<script src="render.js"></script>
+<script src="shots.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

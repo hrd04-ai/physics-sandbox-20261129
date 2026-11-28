@@ -1,0 +1,61 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: #14100c;
+  color: #f3e9d7;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  display: flex; justify-content: center;
+}
+#app { width: 1280px; }
+#topbar {
+  display: flex; align-items: center; justify-content: space-between;
+  background: linear-gradient(180deg, #3a2c1c, #2a2013);
+  border-bottom: 3px solid #c98f2e;
+  padding: 6px 14px; height: 58px;
+}
+#logo {
+  font-size: 26px; font-weight: 900; letter-spacing: 2px; color: #ffc857;
+  text-shadow: 0 2px 0 #7a4d12, 0 3px 6px rgba(0,0,0,.6);
+}
+#tagline { font-size: 11px; letter-spacing: 1.5px; color: #d8c49a; text-transform: uppercase; }
+#simcontrols { display: flex; gap: 8px; align-items: center; }
+button.ctl, button.tool, button.part {
+  background: #4a3823; color: #f3e9d7; border: 2px solid #6e5433; border-radius: 8px;
+  padding: 6px 10px; font-size: 13px; font-weight: 700; cursor: pointer;
+  box-shadow: 0 2px 0 #241a0e;
+}
+button.ctl:hover, button.tool:hover, button.part:hover { background: #5d472c; }
+button.ctl.sel, button.tool.sel, button.part.sel {
+  background: #c98f2e; color: #241a0e; border-color: #ffc857;
+}
+button.ctl.danger { background: #6e2b1e; border-color: #9c4630; }
+button.ctl.danger:hover { background: #833627; }
+.selwrap { font-size: 11px; font-weight: 700; color: #d8c49a; display: flex; flex-direction: column; gap: 2px; }
+.selwrap select {
+  background: #4a3823; color: #f3e9d7; border: 2px solid #6e5433; border-radius: 6px;
+  padding: 3px 4px; font-size: 12px; font-weight: 700;
+}
+#toolbar {
+  display: flex; gap: 18px; align-items: center;
+  background: #241b10; border-bottom: 2px solid #4a3823;
+  padding: 6px 14px; height: 52px;
+}
+.group { display: flex; gap: 6px; align-items: center; }
+.glabel { font-size: 10px; font-weight: 900; letter-spacing: 1.5px; color: #a98d5f; margin-right: 2px; }
+button.part { display: flex; align-items: center; gap: 6px; padding: 5px 8px; font-size: 12px; }
+.sw { width: 14px; height: 14px; border-radius: 3px; display: inline-block; border: 1px solid rgba(0,0,0,.5); }
+.sw.crate { background: #b07a3f; }
+.sw.plank { background: #c99a5b; }
+.sw.girder { background: #7d8894; }
+.sw.ball { background: #e2543e; border-radius: 50%; }
+.sw.wheel { background: #2b2b30; border-radius: 50%; }
+.sw.stone { background: #8b8f94; }
+.sw.tnt { background: #c22f2f; }
+.sw.rocket { background: #d8dde3; }
+.sw.balloon { background: #e86aa8; border-radius: 50%; }
+.sw.egg { background: #f5efe2; border-radius: 50%; }
+#count { font-size: 12px; font-weight: 700; color: #d8c49a; margin-left: 6px; }
+#game { display: block; background: #1d1712; cursor: crosshair; }
+#hints {
+  height: 16px; font-size: 10.5px; color: #a98d5f; text-align: center;
+  background: #14100c; padding-top: 2px; letter-spacing: .4px;
+}
